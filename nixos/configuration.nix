@@ -184,12 +184,11 @@
     pandoc
     typst
     zathura
-    onlyoffice-desktopeditors
 
     # Media
     imv
     mpv
-    drawy
+    krita
     obs-studio
 
     # Messaging
@@ -199,6 +198,7 @@
 
     # Other
     tor-browser
+    brave-origin
   ];
 
   # Nix settings
